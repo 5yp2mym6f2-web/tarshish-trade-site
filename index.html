@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tarshish Trade · תרשיש סחר</title>
-<meta name="description" content="Standards, customs and exclusive representation in Israel. Tarshish Trade brings international products onto Israeli shelves, compliant, certified and sold.">
+<title>ייעוץ תקינה, יבוא וייצוג מותגים בישראל | תרשיש סחר</title>
+<meta name="description" content="תרשיש סחר: ייעוץ תקינה וליווי יבוא מסחרי, בדיקה לפני הזמנה וייצוג מותגים בינלאומיים בישראל. שלחו פרטי מוצר או קטלוג לבדיקה ראשונית.">
 <link rel="canonical" href="https://tarshishtrade.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tarshishtrade.com/">
 <meta property="og:site_name" content="Tarshish Trade">
-<meta property="og:title" content="Tarshish Trade · תרשיש סחר">
-<meta property="og:description" content="Standards, customs and exclusive representation in Israel. International products onto Israeli shelves, compliant, certified and sold.">
+<meta property="og:title" content="ייעוץ תקינה, יבוא וייצוג מותגים בישראל | תרשיש סחר">
+<meta property="og:description" content="תרשיש סחר: ייעוץ תקינה וליווי יבוא מסחרי, בדיקה לפני הזמנה וייצוג מותגים בינלאומיים בישראל. שלחו פרטי מוצר או קטלוג לבדיקה ראשונית.">
 <meta property="og:image" content="https://tarshishtrade.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0E2240">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Frank+Ruhl+Libre:wght@500;700&amp;family=Heebo:wght@400;500;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#0E2240; --gold:#C9A24B; --paper:#F5F1E8; --stone:#6B6B6B; --gold-text:#8A6A1F; --line:#E3DED3; --white:#FFFFFF; --text:#1A2436;
@@ -80,8 +80,8 @@ html[lang=he] .wm-en{display:none}
 .nav.fit-menu .menu-btn{display:inline-flex;align-items:center;justify-content:center;margin-inline-start:auto}
 .links a:hover{border-bottom-color:var(--gold)}
 .lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:4px;padding:2px;background:var(--white)}
-.lang button{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;padding:6px 9px;border-radius:3px;cursor:pointer;color:var(--stone);min-width:36px;min-height:34px}
-.lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.lang a{border:0;background:transparent;font:inherit;font-weight:700;font-size:13px;padding:6px 9px;border-radius:3px;cursor:pointer;color:var(--stone);min-width:36px;min-height:34px;text-decoration:none;text-align:center;display:inline-block}
+.lang a[aria-current=page]{background:var(--ink);color:var(--paper)}
 .menu-btn{display:none;border:1px solid var(--line);background:var(--white);border-radius:4px;min-height:44px;min-width:44px;cursor:pointer;font:inherit;font-weight:700}
 @media (max-width:900px){
   .links{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:4px;padding:8px 0 14px}
@@ -285,7 +285,7 @@ body.modal-open{overflow:hidden}
 html.a11y-contrast,html.a11y-contrast body{background:#000!important;color:#fff!important}
 html.a11y-contrast :where(*:not(img):not(svg):not(path):not(rect):not(circle)){background-color:#000!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important}
 html.a11y-contrast a,html.a11y-contrast button{color:#ffff00!important;text-decoration:underline}
-html.a11y-contrast .btn-primary,html.a11y-contrast .chip[aria-pressed=true],html.a11y-contrast .tab[aria-pressed=true],html.a11y-contrast .lang button[aria-pressed=true]{background-color:#ffff00!important;color:#000!important}
+html.a11y-contrast .btn-primary,html.a11y-contrast .chip[aria-pressed=true],html.a11y-contrast .tab[aria-pressed=true],html.a11y-contrast .lang a[aria-current=page]{background-color:#ffff00!important;color:#000!important}
 html.a11y-contrast svg:not(.keep){filter:invert(1) grayscale(1) contrast(1.4)}
 html.a11y-contrast .wa-float,html.a11y-contrast .a11y-btn{border:2px solid #fff!important}
 html.a11y-contrast .blueprint{background-image:none!important}
@@ -310,15 +310,23 @@ footer .legal-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}
 footer .legal-links a{font-size:13px;font-weight:700}
 
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.resources{padding:36px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.resources h2{font-size:28px}.resources ul{display:flex;flex-wrap:wrap;gap:14px 32px;padding-inline-start:20px;margin-bottom:0}.resources li{max-width:340px}
 </style>
+<link rel="alternate" hreflang="he" href="https://tarshishtrade.com/">
+<link rel="alternate" hreflang="en" href="https://tarshishtrade.com/en/">
+<link rel="alternate" hreflang="ru" href="https://tarshishtrade.com/ru/">
+<link rel="alternate" hreflang="it" href="https://tarshishtrade.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://tarshishtrade.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://tarshishtrade.com/#organization", "name": "Tarshish Trade", "alternateName": "תרשיש סחר", "url": "https://tarshishtrade.com/", "logo": "https://tarshishtrade.com/tarshish-mark-128.png", "email": "hello@tarshishtrade.com"}, {"@type": "WebSite", "url": "https://tarshishtrade.com/", "name": "Tarshish Trade", "inLanguage": "he", "publisher": {"@id": "https://tarshishtrade.com/#organization"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#top" data-i18n="nav.skip">דילוג לתוכן</a>
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Tarshish Trade">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#0E2240" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"/><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"/></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"/><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"/></g></svg>
+    <a class="brand" href="/" aria-label="Tarshish Trade">
+      <svg viewbox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#0E2240" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"></path><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"></path></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"></path><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"></path></g></svg>
       <span class="wordmark"><span class="wm-en">TARSHISH<small>TRADE</small></span><span class="wm-he">תרשיש <span>סחר</span></span></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links" data-i18n="nav.menu">תפריט</button>
@@ -330,10 +338,10 @@ footer .legal-links a{font-size:13px;font-weight:700}
       <a href="#contact" data-i18n="nav.contact">צור קשר</a>
     </nav>
     <div class="lang" role="group" aria-label="Language">
-      <button type="button" data-lang="he" aria-pressed="true">HE</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
-      <button type="button" data-lang="it" aria-pressed="false">IT</button>
+      <a href="/" data-lang="he" hreflang="he" aria-current="page">HE</a>
+      <a href="/en/" data-lang="en" hreflang="en">EN</a>
+      <a href="/ru/" data-lang="ru" hreflang="ru">RU</a>
+      <a href="/it/" data-lang="it" hreflang="it">IT</a>
     </div>
     <a class="btn btn-primary cta-nav" href="#checker" data-i18n="nav.cta">בדיקת היתכנות ליבוא</a>
   </div>
@@ -353,7 +361,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
       </div>
       <div class="file" aria-label="Illustration">
         <div class="file-head"><strong data-i18n="card.title">תיק שחרור יבוא (דוגמה)</strong><span>TT-2026-0417</span></div>
-        <div class="file-row"><div><div class="k" data-i18n="card.k1">מכון התקנים (מת"י)</div><div class="v" data-i18n="card.v1">מאושר: מסלול אירופאי</div></div><span class="status"><i></i><span data-i18n="card.s1">אושר</span></span></div>
+        <div class="file-row"><div><div class="k" data-i18n="card.k1">מכון התקנים (מת&quot;י)</div><div class="v" data-i18n="card.v1">מאושר: מסלול אירופאי</div></div><span class="status"><i></i><span data-i18n="card.s1">אושר</span></span></div>
         <div class="file-row"><div><div class="k" data-i18n="card.k2">פרט מכס</div><div class="v" data-i18n="card.v2">מסווג ומאומת</div></div><span class="status"><i></i><span data-i18n="card.s2">אושר</span></span></div>
         <div class="file-row"><div><div class="k" data-i18n="card.k3">סימון בעברית ותיק טכני</div><div class="v" data-i18n="card.v3">הושלם</div></div><span class="status"><i></i><span data-i18n="card.s3">אושר</span></span></div>
         <div class="file-row"><div><div class="k" data-i18n="card.k4">שחרור מכס</div><div class="v" data-i18n="card.v4">מוכן להפצה בישראל</div></div><span class="status ink"><i></i><span data-i18n="card.s4">שוחרר</span></span></div>
@@ -366,18 +374,18 @@ footer .legal-links a{font-size:13px;font-weight:700}
     <div class="wrap">
       <div class="section-head">
         <h2 data-i18n="pillars.title">שני עולמות, מומחיות אחת</h2>
-        <p data-i18n="pillars.sub">ייעוץ ליבואנים ישראלים מצד אחד, ייצוג בלעדי של יצרנים בינלאומיים מצד שני. אותו אדם, אותה שרשרת, מהמפעל בחו"ל ועד המדף בישראל.</p>
+        <p data-i18n="pillars.sub">ייעוץ ליבואנים ישראלים מצד אחד, ייצוג בלעדי של יצרנים בינלאומיים מצד שני. אותו אדם, אותה שרשרת, מהמפעל בחו&quot;ל ועד המדף בישראל.</p>
       </div>
       <div class="grid">
         <article class="pillar">
           <span class="kicker" data-i18n="p1.kicker">עמוד 1 · יבואנים ישראלים</span>
           <h3 data-i18n="p1.title">ייעוץ תקינה, מכס ורגולציה</h3>
-          <p data-i18n="p1.body">צווארי בקבוק בנמל, בדיקות מעבדה במת"י, הרפורמה האירופית ביבוא ("מה שטוב לאירופה טוב לישראל", מסלולי הצהרה במקום בדיקות), סיווג פרט מכס ותיק מוצר טכני. בודקים לפני שמזמינים, לא אחרי שהמכולה תקועה.</p>
+          <p data-i18n="p1.body">צווארי בקבוק בנמל, בדיקות מעבדה במת&quot;י, הרפורמה האירופית ביבוא (&quot;מה שטוב לאירופה טוב לישראל&quot;, מסלולי הצהרה במקום בדיקות), סיווג פרט מכס ותיק מוצר טכני. בודקים לפני שמזמינים, לא אחרי שהמכולה תקועה.</p>
           <ul>
             <li data-i18n="p1.b1">בדיקת היתכנות ותקינה לפני ההזמנה</li>
             <li data-i18n="p1.b2">סיווג פרט מכס והכנת תיק טכני</li>
-            <li data-i18n="p1.b3">ניהול בדיקות מעבדה, מת"י ועמילי מכס עד השחרור</li>
-            <li data-i18n="p1.b4">השגת זכויות הפצה בלעדיות מול המותג בחו"ל</li>
+            <li data-i18n="p1.b3">ניהול בדיקות מעבדה, מת&quot;י ועמילי מכס עד השחרור</li>
+            <li data-i18n="p1.b4">השגת זכויות הפצה בלעדיות מול המותג בחו&quot;ל</li>
           </ul>
         </article>
         <article class="pillar showcase" id="exclusive">
@@ -385,7 +393,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
           <h3 data-i18n="p2.title">יבוא והפצה בלעדית</h3>
           <p data-i18n="p2.body">ליצרן שרוצה נציג בישראל, לא שורה בקטלוג של מפיץ. אנחנו מוכרים לרשתות, מנהלים את הרגולציה ואת הלקוחות; אתם שולחים את הסחורה.</p>
           <div class="brand-line">
-            <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#F5F1E8" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"/><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"/></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"/><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"/></g></svg>
+            <svg viewbox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#F5F1E8" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"></path><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"></path></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"></path><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"></path></g></svg>
             <div>
               <span class="kicker" data-i18n="show.kicker">מותג נבחר בייצוג בלעדי</span>
               <div class="brand-name" id="showName">ההכרזה בקרוב<small id="showDesc">הייצוג הבלעדי הראשון שלנו של יצרן אירופי נמצא בחתימה. הפרטים יופיעו כאן.</small></div>
@@ -396,6 +404,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
     </div>
   </section>
 
+<section class="resources"><div class="wrap"><h2>שירותים ומידע ליבואנים ולמותגים</h2><ul><li><a href="/he/import-consulting/" hreflang="he">ייעוץ תקינה וליווי יבוא מסחרי</a></li><li><a href="/en/israel-market-entry/" hreflang="en">כניסה לשוק בישראל למותגים בינלאומיים (English)</a></li><li><a href="/he/pre-import-check/" hreflang="he">מה להכין לבדיקה לפני יבוא?</a></li></ul></div></section>
   <section class="checker" id="checker">
     <div class="wrap">
       <div>
@@ -433,7 +442,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
       <div>
         <p data-i18n="edge.body">יועצים מכירים את התיאוריה. יבואנים נתקעים בבירוקרטיה. מכיוון שאנחנו מייבאים ומשחררים בעצמנו את המותג הבלעדי שלנו, אנחנו שולטים בשרשרת כולה, מרצפת המפעל ועד מדף הקמעונאות בישראל.</p>
         <div class="facts">
-          <div class="fact"><b data-i18n="edge.f1k">תקינה</b><span data-i18n="edge.f1v">מת"י, משרד הכלכלה, הבריאות והתקשורת</span></div>
+          <div class="fact"><b data-i18n="edge.f1k">תקינה</b><span data-i18n="edge.f1v">מת&quot;י, משרד הכלכלה, הבריאות והתקשורת</span></div>
           <div class="fact"><b data-i18n="edge.f2k">מכס</b><span data-i18n="edge.f2v">סיווג, רפורמה אירופית, שחרור</span></div>
           <div class="fact"><b data-i18n="edge.f3k">מדף</b><span data-i18n="edge.f3v">רשתות, מותג פרטי, הפצה</span></div>
         </div>
@@ -448,10 +457,10 @@ footer .legal-links a{font-size:13px;font-weight:700}
         <p data-i18n="process.sub">ארבעה שלבים, בסדר הזה. הראשון חוסך את שלושת האחרים מהפתעות.</p>
       </div>
       <div class="steps">
-        <div class="step"><div class="n">01</div><h3 data-i18n="s1.t">בדיקת היתכנות ותקינה מראש</h3><p data-i18n="s1.p">בדיקת דרישות מת"י, משרד הכלכלה, הבריאות והתקשורת, לפני הזמנת הסחורה.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s1.who"></span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s1.docs"></span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s1.time"></span></div></div></div>
-        <div class="step"><div class="n">02</div><h3 data-i18n="s2.t">סיווג מכס ותיק מוצר</h3><p data-i18n="s2.p">קביעת פרט מכס מדויק והכנת תיק טכני מלא, כולל התאמה לרפורמה האירופית.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s2.who"></span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s2.docs"></span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s2.time"></span></div></div></div>
-        <div class="step"><div class="n">03</div><h3 data-i18n="s3.t">ניהול בדיקות ושחרור</h3><p data-i18n="s3.p">ליווי צמוד מול מעבדות הבדיקה, מכון התקנים ועמילי המכס עד לשחרור מלא.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s3.who"></span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s3.docs"></span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s3.time"></span></div></div></div>
-        <div class="step"><div class="n">04</div><h3 data-i18n="s4.t">שיווק והפצה בישראל</h3><p data-i18n="s4.p">החדרה לשוק הישראלי עבור מותגים בינלאומיים בייצוג בלעדי.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s4.who"></span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s4.docs"></span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s4.time"></span></div></div></div>
+        <div class="step"><div class="n">01</div><h3 data-i18n="s1.t">בדיקת היתכנות ותקינה מראש</h3><p data-i18n="s1.p">בדיקת דרישות מת&quot;י, משרד הכלכלה, הבריאות והתקשורת, לפני הזמנת הסחורה.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s1.who">מת&quot;י, משרד הכלכלה / הבריאות / התקשורת, אנחנו</span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s1.docs">מפרט המוצר, קטלוג, דוחות בדיקה קיימים</span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s1.time">3 עד 5 ימי עבודה</span></div></div></div>
+        <div class="step"><div class="n">02</div><h3 data-i18n="s2.t">סיווג מכס ותיק מוצר</h3><p data-i18n="s2.p">קביעת פרט מכס מדויק והכנת תיק טכני מלא, כולל התאמה לרפורמה האירופית.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s2.who">עמיל מכס, רשות המסים, אנחנו</span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s2.docs">חשבונית פרופורמה, הרכב או חומרים, תמונות, תיק טכני</span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s2.time">שבוע עד שבועיים</span></div></div></div>
+        <div class="step"><div class="n">03</div><h3 data-i18n="s3.t">ניהול בדיקות ושחרור</h3><p data-i18n="s3.p">ליווי צמוד מול מעבדות הבדיקה, מכון התקנים ועמילי המכס עד לשחרור מלא.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s3.who">מעבדה מוכרת או מת&quot;י, עמיל המכס, הנמל</span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s3.docs">דגימות, הצהרות, תוויות סופיות</span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s3.time">לפי המסלול: 2 עד 10 שבועות</span></div></div></div>
+        <div class="step"><div class="n">04</div><h3 data-i18n="s4.t">שיווק והפצה בישראל</h3><p data-i18n="s4.p">החדרה לשוק הישראלי עבור מותגים בינלאומיים בייצוג בלעדי.</p><button class="more" type="button" aria-expanded="false" data-i18n="step.more">פרטים</button><div class="detail" hidden><div><b data-i18n="result.authority">מי מעורב</b><span data-i18n="s4.who">קניינים ברשתות, מפיצים, אנחנו</span></div><div><b data-i18n="result.docs">מה נדרש</b><span data-i18n="s4.docs">מחירון, מצגת מותג, מלאי ראשון</span></div><div><b data-i18n="result.time">זמן טיפוסי</b><span data-i18n="s4.time">מתמשך</span></div></div></div>
       </div>
     </div>
   </section>
@@ -462,20 +471,20 @@ footer .legal-links a{font-size:13px;font-weight:700}
       <div class="team">
         <div class="person-card david">
           <div class="person-head">
-            <img src="david-founder-headshot-384.webp" width="384" height="384" alt="דוד פיצ'חדזה, מייסד ומנכ&quot;ל תרשיש סחר" data-i18n-alt="team.david.alt" loading="lazy" decoding="async">
-            <div><div class="name" data-i18n="team.david.name">דוד פיצ'חדזה</div><div class="role" data-i18n="team.david.role">מייסד ומנכ"ל</div></div>
+            <img src="/david-founder-headshot-384.webp" width="384" height="384" alt="דוד פיצ&#x27;חדזה, מייסד ומנכ&quot;ל תרשיש סחר" data-i18n-alt="team.david.alt" loading="lazy" decoding="async">
+            <div><div class="name" data-i18n="team.david.name">דוד פיצ&#x27;חדזה</div><div class="role" data-i18n="team.david.role">מייסד ומנכ&quot;ל</div></div>
           </div>
           <p class="bio" data-i18n="team.david.bio">יזם ומנהל בעל ניסיון עסקי רחב מחברות מובילות בתחום הפינטק. מתמחה באסטרטגיה, פיתוח עסקי וניהול קשרי לקוחות, ומוביל את החזון והצמיחה של החברה תוך הטמעת סטנדרטים של שקיפות, מהירות וחדשנות בתהליכי היבוא והסחר.</p>
         </div>
         <div class="person-card michael">
           <div class="person-head">
-            <img src="michael-headshot-384-v6.webp" width="384" height="384" alt="מיכאל פיצ'חדזה, יועץ בכיר לתקינה ויבוא בתרשיש סחר" data-i18n-alt="founder.alt" loading="lazy" decoding="async">
-            <div><div class="name" data-i18n="founder.name">מיכאל פיצ'חדזה</div><div class="role" data-i18n="founder.role">יועץ בכיר לתקינה ויבוא</div></div>
+            <img src="/michael-headshot-384-v6.webp" width="384" height="384" alt="מיכאל פיצ&#x27;חדזה, יועץ בכיר לתקינה ויבוא בתרשיש סחר" data-i18n-alt="founder.alt" loading="lazy" decoding="async">
+            <div><div class="name" data-i18n="founder.name">מיכאל פיצ&#x27;חדזה</div><div class="role" data-i18n="founder.role">יועץ בכיר לתקינה ויבוא</div></div>
           </div>
           <p class="bio" data-i18n="founder.bio">יותר מחמש-עשרה שנים ביבוא וייצוא של סחורות לישראל, אחרי עשור בניהול כל קו המוצרים של פוקס הום בפוקס-ויזל, לצד מינֶנֶה ומותגים נוספים בקבוצה. הוביל קווי מוצר רבים דרך תו התקן של מכון התקנים עד לדרגת היהלום של תו התקן היוקרתי. עובד בעברית, באנגלית וברוסית.</p>
           <div class="proof">
           <div data-i18n="founder.pr1">עשור בניהול קו המוצרים של פוקס הום, מקור, תקינה, לוגיסטיקה, קמעונאות</div>
-          <div data-i18n="founder.pr2">קווי מוצר שהובלו לדרגת היהלום של תו התקן היוקרתי של מת"י</div>
+          <div data-i18n="founder.pr2">קווי מוצר שהובלו לדרגת היהלום של תו התקן היוקרתי של מת&quot;י</div>
           <div data-i18n="founder.pr3">מדיניות ברורה: לא מייעצים למתחרה של מותג שאנחנו מייצגים</div>
         </div>
       </div>
@@ -502,7 +511,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
           <div class="field full"><label for="f_notes" data-i18n="lead.notes">הערות</label><textarea id="f_notes" name="notes"></textarea></div>
           <div class="hp" aria-hidden="true"><label for="f_website">Website</label><input id="f_website" name="website" tabindex="-1" autocomplete="off"></div>
           <div class="consent"><input type="checkbox" id="f_consent" name="consent" required><label for="f_consent" id="consentLabel">קראתי ואני מאשר/ת את <a href="#privacy">מדיניות הפרטיות</a> ו<a href="#terms">תנאי השימוש</a> של האתר</label></div>
-          <div class="submit"><button class="btn btn-primary" type="submit" data-i18n="lead.submit">קבלת הערכה ראשונית</button><a class="btn btn-outline wa-btn" id="waBtn" href="https://wa.me/972526240062?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A2%D7%95%D7%93%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9B%D7%9D." target="_blank" rel="noopener"><svg class="keep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.9L3 21l2-4.9A8.4 8.4 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4z"/></svg><span>WhatsApp</span></a><span id="formMsg" class="how" aria-live="polite"></span></div>
+          <div class="submit"><button class="btn btn-primary" type="submit" data-i18n="lead.submit">קבלת הערכה ראשונית</button><a class="btn btn-outline wa-btn" id="waBtn" href="https://wa.me/972526240062?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A2%D7%95%D7%93%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9B%D7%9D." target="_blank" rel="noopener"><svg class="keep" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.9L3 21l2-4.9A8.4 8.4 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4z"></path></svg><span>WhatsApp</span></a><span id="formMsg" class="how" aria-live="polite"></span></div>
           <div class="mail-alt" id="mailAlt" hidden><span id="altLead"></span><a id="mailLink" href="#" data-i18n="lead.alt.mail">בתוכנת המייל</a><a id="gmailLink" href="#" target="_blank" rel="noopener" data-i18n="lead.alt.gmail">פתיחה ב-Gmail</a><button type="button" id="copyMsg" data-i18n="lead.alt.copy">העתקת ההודעה</button><span id="copyNote" aria-live="polite"></span></div>
         </form>
       </div>
@@ -514,11 +523,11 @@ footer .legal-links a{font-size:13px;font-weight:700}
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="brand" href="#top" aria-label="Tarshish Trade" style="margin-bottom:14px">
-          <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#0E2240" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"/><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"/></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"/><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"/></g></svg>
+        <a class="brand" href="/" aria-label="Tarshish Trade" style="margin-bottom:14px">
+          <svg viewbox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#0E2240" stroke-width="10"><path d="M 74 34 L 72 34 A 12 12 0 0 1 84 46 L 84 54 A 12 12 0 0 1 72 66 L 42 66"></path><path d="M 26 66 L 28 66 A 12 12 0 0 1 16 54 L 16 46 A 12 12 0 0 1 28 34 L 58 34"></path></g><g fill="none" stroke="#C9A24B" stroke-width="10"><path d="M 66 74 L 66 72 A 12 12 0 0 1 54 84 L 46 84 A 12 12 0 0 1 34 72 L 34 42"></path><path d="M 34 26 L 34 28 A 12 12 0 0 1 46 16 L 54 16 A 12 12 0 0 1 66 28 L 66 58"></path></g></svg>
           <span class="wordmark"><span class="wm-en">TARSHISH<small>TRADE</small></span><span class="wm-he">תרשיש <span>סחר</span></span></span>
         </a>
-        <p data-i18n="f.about">תקינה, מכס וייצוג בלעדי בישראל. מביאים מוצרים מחו"ל למדף הישראלי, עומדים בתקן, מאושרים, ונמכרים.</p>
+        <p data-i18n="f.about">תקינה, מכס וייצוג בלעדי בישראל. מביאים מוצרים מחו&quot;ל למדף הישראלי, עומדים בתקן, מאושרים, ונמכרים.</p>
       </div>
       <div>
         <h4 data-i18n="f.links">קישורים</h4>
@@ -539,10 +548,10 @@ footer .legal-links a{font-size:13px;font-weight:700}
         </ul>
         <h4 style="margin-top:18px" data-i18n="f.lang">שפה</h4>
         <div class="lang" role="group" aria-label="Language">
-          <button type="button" data-lang="he" aria-pressed="true">HE</button>
-          <button type="button" data-lang="en" aria-pressed="false">EN</button>
-          <button type="button" data-lang="ru" aria-pressed="false">RU</button>
-          <button type="button" data-lang="it" aria-pressed="false">IT</button>
+          <a href="/" data-lang="he" hreflang="he" aria-current="page">HE</a>
+          <a href="/en/" data-lang="en" hreflang="en">EN</a>
+          <a href="/ru/" data-lang="ru" hreflang="ru">RU</a>
+          <a href="/it/" data-lang="it" hreflang="it">IT</a>
         </div>
       </div>
     </div>
@@ -560,9 +569,9 @@ footer .legal-links a{font-size:13px;font-weight:700}
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/972526240062?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A2%D7%95%D7%93%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9B%D7%9D." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="keep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.9L3 21l2-4.9A8.4 8.4 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4z"/></svg><span>WhatsApp</span></a>
+<a class="wa-float" href="https://wa.me/972526240062?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%A4%D7%A0%D7%99%D7%99%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%94%D7%90%D7%AA%D7%A8.%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%A2%D7%95%D7%93%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA%20%D7%A9%D7%9C%D7%9B%D7%9D." target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="keep" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.7-.9L3 21l2-4.9A8.4 8.4 0 0 1 3 11.5a8.4 8.4 0 0 1 9-8.4 8.4 8.4 0 0 1 9 8.4z"></path></svg><span>WhatsApp</span></a>
 
-<button type="button" class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="נגישות" data-i18n-aria="a11y.open"><svg class="keep" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M4 8.5c3 .8 5.5 1.1 8 1.1s5-.3 8-1.1l.5 1.9c-2.3.6-4.2.9-6 1v2.6l2.6 7.1-1.9.7-2.6-6.8h-1.2l-2.6 6.8-1.9-.7 2.6-7.1v-2.6c-1.8-.1-3.7-.4-6-1L4 8.5z"/></svg></button>
+<button type="button" class="a11y-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="נגישות" data-i18n-aria="a11y.open"><svg class="keep" viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4.5" r="2"></circle><path d="M4 8.5c3 .8 5.5 1.1 8 1.1s5-.3 8-1.1l.5 1.9c-2.3.6-4.2.9-6 1v2.6l2.6 7.1-1.9.7-2.6-6.8h-1.2l-2.6 6.8-1.9-.7 2.6-7.1v-2.6c-1.8-.1-3.7-.4-6-1L4 8.5z"></path></svg></button>
 <div class="a11y-panel" id="a11yPanel" hidden role="dialog" aria-label="תפריט נגישות" data-i18n-aria="a11y.title">
   <h3><span data-i18n="a11y.title">תפריט נגישות</span><button type="button" class="x" id="a11yClose" aria-label="סגירה" data-i18n-aria="a11y.close">×</button></h3>
   <div class="a11y-grid">
@@ -776,13 +785,17 @@ footer .legal-links a{font-size:13px;font-weight:700}
   var SUPPORTED = ["he","en","ru","it"];
   var RTL = {he:true};
 
+  var HOME = {he:"/", en:"/en/", ru:"/ru/", it:"/it/"};
   function initialLang(){
+    // Each language has a stable, pre-rendered address. Keep existing ?lang= links working.
     var u = new URLSearchParams(location.search).get("lang");
-    if (SUPPORTED.indexOf(u) >= 0) return u;
-    try { var s = localStorage.getItem("tt-lang"); if (SUPPORTED.indexOf(s) >= 0) return s; } catch(e){}
-    var langs = navigator.languages || [navigator.language || "he"];
-    for (var i = 0; i < langs.length; i++) { var c = String(langs[i]).slice(0,2).toLowerCase(); if (SUPPORTED.indexOf(c) >= 0) return c; }
-    return "he";
+    if (SUPPORTED.indexOf(u) >= 0) {
+      var query = new URLSearchParams(location.search); query.delete("lang");
+      var target = HOME[u] + (query.toString() ? "?" + query.toString() : "") + location.hash;
+      if (target !== location.pathname + location.search + location.hash) location.replace(target);
+      return u;
+    }
+    return document.documentElement.lang || "he";
   }
   function apply(lang){
     var d = T[lang] || T.he;
@@ -794,8 +807,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
     var nm = SHOWCASE_PUBLIC ? d["show.name"] : d["show.soonName"], ds = SHOWCASE_PUBLIC ? d["show.desc"] : d["show.soonDesc"];
     name.firstChild.nodeValue = nm; desc.textContent = ds;
     var bs = document.querySelectorAll("[data-lang]");
-    for (var j = 0; j < bs.length; j++) bs[j].setAttribute("aria-pressed", bs[j].getAttribute("data-lang") === lang ? "true" : "false");
-    document.title = lang === "he" ? "תרשיש סחר · Tarshish Trade" : "Tarshish Trade · תרשיש סחר";
+    for (var j = 0; j < bs.length; j++) { if (bs[j].getAttribute("data-lang") === lang) bs[j].setAttribute("aria-current", "page"); else bs[j].removeAttribute("aria-current"); }
     var wl = document.querySelectorAll(".wa-float, #waBtn");   // both WhatsApp buttons open with a ready first message
     for (var w = 0; w < wl.length && WHATSAPP_NUMBER; w++) wl[w].href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(d["wa.hello"]);
     try { localStorage.setItem("tt-lang", lang); } catch(e){}
@@ -804,11 +816,18 @@ footer .legal-links a{font-size:13px;font-weight:700}
   var current = initialLang();
   apply(current);
   (function(){ var ims = document.querySelectorAll("[data-i18n-alt]"); for (var ai = 0; ai < ims.length; ai++) ims[ai].alt = T[current][ims[ai].getAttribute("data-i18n-alt")]; })();
-  document.addEventListener("click", function(ev){
-    var b = ev.target.closest && ev.target.closest("[data-lang]");
-    if (b) { apply(b.getAttribute("data-lang")); }
-  });
 
+
+  // Local measurement events contain only these allowlisted categories. An analytics adapter is optional.
+  // No form values, URLs, referrers or free text are read here. Without an adapter nothing is sent or stored.
+  function measure(name, fields){
+    var allowed = ["lead_form_started", "lead_form_succeeded", "feasibility_result_viewed", "whatsapp_clicked"];
+    if (allowed.indexOf(name) < 0 || !window.CustomEvent) return;
+    var properties = {language: current, audience: type === "brand" ? "brand" : "importer"};
+    if (fields && CATS.indexOf(fields.category) >= 0) properties.category = fields.category;
+    if (fields && ORIGINS.indexOf(fields.origin) >= 0) properties.origin = fields.origin;
+    window.dispatchEvent(new CustomEvent("tt:measurement", {detail: {event: name, properties: properties}}));
+  }
 
   // ---- feasibility checker ----
   function scrollMode(){ return (document.documentElement.classList.contains("a11y-nomotion") || (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches)) ? "auto" : "smooth"; }
@@ -843,6 +862,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
     var summary = d["cat." + pick.cat] + " · " + d["origin." + pick.origin] + " · " + d["path." + p + ".name"];
     document.getElementById("toWa").href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(d["wa.hello"] + "\n" + summary);
     res.hidden = false; shown = true;
+    measure("feasibility_result_viewed", {category: pick.cat, origin: pick.origin});
     if (!render.scrolled) { res.scrollIntoView({behavior:scrollMode(), block:"nearest"}); render.scrolled = true; }
   }
   document.getElementById("runCheck").addEventListener("click", render);
@@ -991,8 +1011,9 @@ footer .legal-links a{font-size:13px;font-weight:700}
   links.addEventListener("click", function(ev){ if (ev.target.tagName === "A") { links.classList.remove("open"); mb.setAttribute("aria-expanded","false"); } });
 
   // visitor type tabs
-  var type = "importer";
+  var type = new URLSearchParams(location.search).get("audience") === "brand" ? "brand" : "importer";
   var tabs = document.querySelectorAll(".tab");
+  for (var ti = 0; ti < tabs.length; ti++) tabs[ti].setAttribute("aria-pressed", tabs[ti].getAttribute("data-type") === type ? "true" : "false");
   for (var t = 0; t < tabs.length; t++) tabs[t].addEventListener("click", function(){
     type = this.getAttribute("data-type");
     for (var u = 0; u < tabs.length; u++) tabs[u].setAttribute("aria-pressed", tabs[u] === this ? "true" : "false");
@@ -1017,6 +1038,17 @@ footer .legal-links a{font-size:13px;font-weight:700}
   window.addEventListener("resize", queueFit); window.addEventListener("load", queueFit);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(queueFit);
   if (window.MutationObserver) new MutationObserver(queueFit).observe(document.documentElement, {attributes: true, attributeFilter: ["class", "lang"]});
+
+  var formStarted = false;
+  document.getElementById("leadForm").addEventListener("focusin", function(ev){
+    if (!formStarted && /^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName) && ev.target.name !== "website") {
+      formStarted = true; measure("lead_form_started");
+    }
+  });
+  document.addEventListener("click", function(ev){
+    var a = ev.target.closest && ev.target.closest("a[href]");
+    if (a && /^https:\/\/wa\.me\//.test(a.href)) measure("whatsapp_clicked");
+  });
 
   // form -> our inbox. With FORM_ENDPOINT set, the page sends the enquiry itself to our Google Apps Script receiver
   // (a row in our sheet + an email to us). Without it, or if sending fails, the visitor's own mail program is offered.
@@ -1046,7 +1078,7 @@ footer .legal-links a{font-size:13px;font-weight:700}
     var ctl = window.AbortController ? new AbortController() : null, timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 20000);
     fetch(FORM_ENDPOINT, {method: "POST", body: data, signal: ctl ? ctl.signal : undefined})
       .then(function(r){ return r.json(); })
-      .then(function(j){ if (!j || !j.ok) throw new Error("refused"); msg.textContent = d["lead.done"]; f.reset(); })
+      .then(function(j){ if (!j || !j.ok) throw new Error("refused"); msg.textContent = d["lead.done"]; measure("lead_form_succeeded"); formStarted = false; f.reset(); })
       .catch(function(){ msg.textContent = ""; offer("lead.failed"); })
       .then(function(){ clearTimeout(timer); btn.disabled = false; });
   });
